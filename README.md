@@ -109,3 +109,7 @@ nohup /opt/yousj-captcha/run.sh >/dev/null 2>&1 &
 ## License
 
 MIT
+
+## License
+
+MIT + NO CLAUDE License (MITNC-1.0) — see [LICENSE](LICENSE). No Claude / Anthropic use permitted.
